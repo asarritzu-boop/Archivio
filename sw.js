@@ -1,4 +1,4 @@
-const CACHE_NAME = 'archivio-v1';
+const CACHE_NAME = 'archivio-v2';
 
 // Tutte le risorse dell'app da mettere in cache al momento dell'installazione
 const ASSETS_TO_CACHE = [
