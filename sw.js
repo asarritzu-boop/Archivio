@@ -1,4 +1,4 @@
-const CACHE_NAME = 'archivio-v2';
+const CACHE_NAME = 'archivio-v3';
 
 // Tutte le risorse dell'app da mettere in cache al momento dell'installazione
 const ASSETS_TO_CACHE = [
@@ -26,7 +26,7 @@ self.addEventListener('activate', event => {
     caches.keys().then(keys =>
       Promise.all(
         keys
-          .filter(key => key !== CACHE_NAME)
+          .filter(key => key.startsWith('archivio-') && key !== CACHE_NAME)
           .map(key => {
             console.log('[SW] Eliminazione vecchia cache:', key);
             return caches.delete(key);
